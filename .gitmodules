@@ -1,0 +1,3 @@
+[submodule "configs/agents/skills"]
+	path = configs/agents/.agents/skills
+	url = https://github.com/cmdrrobin/skills.git
