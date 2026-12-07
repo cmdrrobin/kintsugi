@@ -1,0 +1,9 @@
+[tools]
+"aqua:joshmedeski/sesh" = "latest"
+"github:agavra/tuicr" = "latest"
+go = "1.27.4"
+jujutsu = "latest"
+node = "26.13.1"
+uv = "latest"
+
+[settings.upgrade]
